@@ -31453,7 +31453,7 @@ function LL(t, e = {}) {
   );
 }
 const sr = "0x000",
-  Bf = "https://x.com/testicleworld",
+  Bf = "https://x.com/testicleEth",
   SE = "https://x.com/tisgambino",
   cl = "./logo.jpg",
   il = `https://app.uniswap.org/#/swap?inputCurrency=eth&outputCurrency=${sr}`,
